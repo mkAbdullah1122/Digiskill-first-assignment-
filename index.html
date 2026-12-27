@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Daily Tasks</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="page-header">
+      <p class="eyebrow">MY PERSONAL PLANNER</p>
+      <h1>My Daily Tasks</h1>
+      <p class="subtitle">A simple space to plan your day and stay on track.</p>
+    </header>
+
+    <section class="panel" aria-labelledby="add-heading">
+      <h2 id="add-heading">Add a new task</h2>
+      <form class="task-form">
+        <label>Task title
+          <input type="text" placeholder="e.g. Complete HTML assignment">
+        </label>
+        <label>Due date
+          <input type="date">
+        </label>
+        <label>Priority
+          <select>
+            <option>Choose priority</option>
+            <option>Low</option>
+            <option>Medium</option>
+            <option>High</option>
+          </select>
+        </label>
+        <button type="button" class="add-button">+ Add Task</button>
+      </form>
+    </section>
+
+    <section class="tasks-section" aria-labelledby="tasks-heading">
+      <div class="section-top">
+        <div>
+          <h2 id="tasks-heading">Today's tasks</h2>
+          <p class="muted">You have 5 tasks in your list</p>
+        </div>
+        <div class="filters" aria-label="Task filters">
+          <button type="button" class="filter active">All</button>
+          <button type="button" class="filter">Active</button>
+          <button type="button" class="filter">Completed</button>
+        </div>
+      </div>
+
+      <div class="task-list">
+        <article class="task-card completed">
+          <input type="checkbox" checked aria-label="Mark HTML notes completed">
+          <div class="task-info"><h3>Revise HTML notes</h3><p>Due: 27 Dec 2026</p></div>
+          <span class="priority low">Low</span>
+          <div class="actions"><button type="button">Edit</button><button type="button" class="delete">Delete</button></div>
+        </article>
+
+        <article class="task-card">
+          <input type="checkbox" aria-label="Mark CSS practice completed">
+          <div class="task-info"><h3>Practice CSS styling</h3><p>Due: 28 Dec 2026</p></div>
+          <span class="priority high">High</span>
+          <div class="actions"><button type="button">Edit</button><button type="button" class="delete">Delete</button></div>
+        </article>
+
+        <article class="task-card">
+          <input type="checkbox" aria-label="Mark JavaScript lesson completed">
+          <div class="task-info"><h3>Watch JavaScript lesson</h3><p>Due: 29 Dec 2026</p></div>
+          <span class="priority medium">Medium</span>
+          <div class="actions"><button type="button">Edit</button><button type="button" class="delete">Delete</button></div>
+        </article>
+
+        <article class="task-card">
+          <input type="checkbox" aria-label="Mark DigiSkills quiz completed">
+          <div class="task-info"><h3>Complete DigiSkills quiz</h3><p>Due: 30 Dec 2026</p></div>
+          <span class="priority high">High</span>
+          <div class="actions"><button type="button">Edit</button><button type="button" class="delete">Delete</button></div>
+        </article>
+
+        <article class="task-card">
+          <input type="checkbox" aria-label="Mark project README completed">
+          <div class="task-info"><h3>Prepare project README</h3><p>Due: 31 Dec 2026</p></div>
+          <span class="priority low">Low</span>
+          <div class="actions"><button type="button">Edit</button><button type="button" class="delete">Delete</button></div>
+        </article>
+      </div>
+    </section>
+    <footer>My Daily Tasks <span>•</span> Stay organized, one task at a time.</footer>
+  </main>
+</body>
+</html>
